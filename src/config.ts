@@ -8,10 +8,10 @@ import type {
 import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
-	title: "ZY知识库",
+	title: "BLDSMR",
 	subtitle: "欢迎来到我的博客",
 	lang: "zh_CN", // 'en', 'zh_CN', 'zh_TW', 'ja', 'ko', 'es', 'th'
-	siteStartDate: "2023-04-08", // 站点开始日期，用于侧边栏「站点统计」计算运行天数，请改成博客实际建立日期
+	siteStartDate: "2026-12-18", // 站点开始日期，用于侧边栏「站点统计」计算运行天数，请改成博客实际建立日期
 	themeColor: {
 		hue: 250, // Default hue for the theme color, from 0 to 360. e.g. red: 0, teal: 200, cyan: 250, pink: 345
 		fixed: false, // Hide the theme color picker for visitors
@@ -93,25 +93,18 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "assets/images/logo.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "ZyPlj",
-	bio: "一个热爱编程的全栈开发者，热爱开源，热爱分享。",
+	avatar: "assets/images/logo.jpg", // 头像，后面讲怎么换
+	name: "BLDSMR",
+	bio: "记录生活、技术与热爱。",
 	links: [
-		{
-			name: "博客园",
-			icon: "fa6-solid:blog", // Visit https://icones.js.org/ for icon codes
-			// You will need to install the corresponding icon set if it's not already included
-			// `pnpm add @iconify-json/<icon-set-name>`
-			url: "https://www.cnblogs.com/ZYPLJ",
-		},
 		{
 			name: "GitHub",
 			icon: "fa6-brands:github",
-			url: "https://github.com/ZyPLJ",
+			url: "https://github.com/WSADSZAS",
 		},
+		// 不需要的社交链接直接删掉
 	],
 };
-
 export const licenseConfig: LicenseConfig = {
 	enable: true,
 	name: "CC BY-NC-SA 4.0",
